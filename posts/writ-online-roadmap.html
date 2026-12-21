@@ -27,23 +27,13 @@
 </header>
 <div class="markdown post-body">
 <h1 id="h-the-writ-online-roadmap">The Writ Online roadmap</h1>
-<p>Writ Online is a persistent, simulated world. Important persons and player characters are simulated continuously. They have daily needs, schedules, goals of their own, and can form parties, trade, work, and much more. The game also simulates large populations in an efficient way, to keep the world consistent to its scale goal, which is on the order of thousands of square kilometers.</p>
+<p>Writ Online is a persistent, simulated world. Important persons and player characters are simulated continuously. They have daily needs, schedules, goals of their own, and can form parties, trade, work, and much more.</p>
 <p>This roadmap is a high-level outline of the development process' progress.</p>
 <hr />
-<h2 id="h-1-the-simulation-engine">1. The simulation engine</h2>
-<p>The deterministic core everything else runs on.</p>
+<h2 id="h-1-a-living-world">1. A living world</h2>
 <ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Second-by-second simulated time, with exact catch-up when nobody is watching</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Real physical units for mass, volume, energy and time throughout</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Deterministic randomness: the same world replays the same way, even across save and restore</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Clear separation between &quot;you can't do that&quot; and genuine faults</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Everything in the world defined as readable content<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Races, items, recipes, buildings, occupations and places</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Layered scenarios on top of a shared base</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Selectable rule profiles for different worlds and servers</li>
-</ul>
-</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Performance work so larger populations run at full speed <em>(in progress)</em></li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>The world runs second by second, and keeps going while you're away</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Things have real weights and sizes, food has real calories, and journeys take real time</li>
 </ul>
 <h2 id="h-2-world-geography-and-places">2. World, geography and places</h2>
 <p>The land itself, and the places people live and travel.</p>
@@ -52,68 +42,90 @@
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Hex-based geography with local daylight and seasons</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Detailed local places that persist and change between visits<ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Homes, workshops, farms and wells</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Settlement-owned farm plots and production sites</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Town-owned fields and workshops</li>
 </ul>
 </li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Cooperative playtest scenarios and a six-settlement demo region</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>A test world where every feature of the game is represented and played together, deployed and playtested. It is slowly being built up into a world that holds together physically, economically and politically.<ul>
+<li>Places: market towns and a highland seat; farms, wells, temples and workshops; river fords and crossings; woods, meadows, moors, fens and marsh; a salt shore and tidal flats; mountain passes, a border quarry and a cave</li>
+<li>Politics: a march government with a reeve and a captain of the watch who can raise forces, taxes that pay the watch, a merchants' association with its own treasury, and outlaw bands that form from hardship</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>New regions in the test world: coast, forest and steppe, each with their own cultures</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>The starting world: a fully explorable 1,000 km by 900 km land with a population of around 5,000,000</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Ecology<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Water that flows and runs out</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fishing waters</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Herds and wildlife</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Finite natural resources</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Water that flows and runs out <em>(in progress)</em><ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Rivers, streams, lakes and coasts, with drinkable water drawn at each source's own rate</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Connected river networks, fords, and sources that dry out with the weather</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Climate and weather that vary by region and season <em>(in progress)</em></li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fishing waters<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Fishing rivers, lakes and the sea with line and net</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fishers who work distant waters, and living fish populations that feed on each other</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Herds and wildlife<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Kept herds that breed, graze, give milk, wool and eggs, and can starve</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Hunting, capturing and taming animals</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Predators that hunt herds and people, and culling them</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Finite natural resources <em>(in progress)</em><ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Resources that run out or regrow, including sustained timber</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Towns that gather enough timber and fuel to last the winter</li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Movement and travel<ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Walking between places for shelter, warmth, refuge and exploration</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Roads and hex improvements</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Carrying loads, and camps</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Building and repairing roads, bridges and other improvements to the land</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Roads that wear with traffic, and choosing between road and open country</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Pack animals, mounts and camps with shelter, fire and watches</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Travelling with dependents</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Boats, swimming, climbing and wheeled vehicles</li>
 </ul>
 </li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Underground places: caves, wells, ruins and artifacts</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Underground places: caves and old mines with real hazards and finite contents</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Finding, recognising and keeping curios</li>
 </ul>
 <h2 id="h-3-people-and-bodies">3. People and bodies</h2>
 <p>Every person is a body with needs, not a bag of hit points.</p>
 <ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Physiology<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Hunger, thirst, fatigue and rest</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Exertion from work, charged the same way for one person or a whole crew</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Temperature and shelter</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Body systems<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Food and water stores that fill and drain, with hunger, thirst, fatigue and rest</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Work and travel tire you out, and heavy loads slow you down</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Body temperature and shelter</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Wounds to specific body parts, with bleeding, infection and tissue damage</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Illness and poison: contaminated supplies, dose, onset and treatment</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Sleep as its own need, apart from rest, with hunger and thirst wearing you down faster</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Severed limbs, amputation and prosthetics</li>
 </ul>
 </li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Deprivation and death by cause</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>First aid, treatment and recovery</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Deprivation and death by cause, through real damage to vital parts of the body</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>First aid, diagnosis, treatment and recovery</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Injuries from cold, heat and dangerous work, for individuals and crews</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Disease that spreads by contact and from natural sources</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Residents who give first aid to others and rescue them</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Character creation rooted in where and to whom you're born<ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Life histories and natural lifespans for each ancestry</li>
 </ul>
 </li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Skills that grow with practice</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Injuries from the environment and from dangerous work</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Illness, poison and self-diagnosis</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Deeper medicine and long-term care</li>
 </ul>
 <h2 id="h-4-families-and-populations">4. Families and populations</h2>
 <p>The whole population is simulated, not just the people a player can see.</p>
 <ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Partnership, marriage, pregnancy and birth</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Children who grow up within families, and adoption</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Group simulation of large populations<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Groups defined by ancestry, culture, faith and station, with age bands and a sex ratio</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Shared group bodies that eat, drink, lodge and suffer from climate and shortage</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Deaths by real cause at group scale</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>People drawn out as individuals when it matters: meeting a player, marrying, holding office or property</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>People returned to their group, still identified, when they're no longer needed in detail</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Group members who stay named and keep their relationships while being simulated cheaply</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Group occupational work<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Job holders assigned to settlement workshops and fields automatically</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Crews sized by who holds the trade and limited by what each place can hold</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Crew work and tiredness charged exactly as for an individual</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Farming takes priority when crops need tending</li>
-</ul>
-</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Group births, aging and households</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Households tied to a shared home, and people who form and end partnerships on their own</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Every town's whole population lives its life, even the people you never meet<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Townsfolk of every ancestry, culture, faith and station eat, drink, need shelter, and suffer from cold and shortage</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>They die of real causes, and pair up, have children and grow their towns</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>They work their town's workshops and fields as smiths, farmers, weavers, tanners, brewers, bakers and more, and get better with practice</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Anyone in the crowd can step forward as a full person when it matters (when you meet them, or they marry or take office), and keeps their name and relationships when they step back</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Children across the population growing up, and households forming</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Migration between settlements</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Learning a trade by working in a group</li>
 </ul>
 </li>
 </ul>
@@ -123,25 +135,25 @@
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Daily routines: sleep, work, meals, shopping, socialising and travel</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Personal goals pursued by the people themselves<ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Earn a living, and find food and water</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Study, teach, research and map the land</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Study, teach, research, decipher, keep archives and map the land</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Barter, make friends and seek revenge</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Marry, and have or adopt children</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Decipher texts and keep archives</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Flee danger</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Pilgrimages, keepsakes, grief and gatherings</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Flee danger</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Festivals and mourning</li>
 </ul>
 </li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Occupations that do real work: smiths, woodcutters, farmers, charcoal burners and more</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>More trades<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fishing and herding</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Masonry and pottery</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Standing watch and patrol</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Leading worship</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Masonry and pottery</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Standing watch and patrol, paid from real wages</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fishing and herding as settlement work</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Settlement crews that hunt, fish and forage</li>
 </ul>
 </li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Towns that feed themselves year-round from their fields, herds and stores <em>(in progress)</em></li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Commuting to work outside town, and personal time</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Investing in someone else's business</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Settlement leaders who decide what gets built and produced</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Settlement leaders who decide what gets built and produced, and who ration in a shortage</li>
 </ul>
 <h2 id="h-6-crafting-buildings-and-property">6. Crafting, buildings and property</h2>
 <ul>
@@ -149,31 +161,42 @@
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Crafting quality that depends on skill, materials and tools</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Repair, alchemy and preparation</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Homes, hearths and household fuel</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Settlement production<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Settlement-owned workshops run batches from the settlement's own stock</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Settlement farm plots planted, tended and harvested by local crews</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Furnaces and other processes that need tending over time</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Cooking and fuel management at home</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Towns that make their own goods<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Town workshops that work from the town's own stores</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Town fields planted, tended and harvested by local crews</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Clothing and preserved food made from what the town produces</li>
 </ul>
 </li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Building, maintaining and upgrading structures and infrastructure</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Stoves, cooking and fuel management at home</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Building, maintaining and upgrading structures<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Roads, bridges, wells, watchtowers and storehouses, built from goods brought in over time</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Housing that can run out as a town grows</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Clearing woodland, and residents who build their own homes</li>
+</ul>
+</li>
 </ul>
 <h2 id="h-7-trade-and-economy">7. Trade and economy</h2>
 <ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Barter between residents, driven by real need</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Local markets and prices</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Settlement stockpiles that feed production and the population</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Local markets, with prices set by real supply and demand, building needs, route access and danger</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Merchants sell only what they actually have, and a town's treasury can run dry</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Town stores that feed both workshops and townsfolk</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Inventories, containers, spoilage and storage</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Cargo, caravans and long-distance logistics</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Contracts, debt and shared ventures</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Regional economies that rise and fall with supply</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Supply contracts with the pay set aside up front, and claims for what you're owed if they're broken</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Cargo, caravans and long-distance logistics <em>(in progress)</em><ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Hauling cargo along real routes, and merchant caravans that trade on their own</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Standing supply arrangements between towns</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Appraising and haggling over bundles of goods</li>
 </ul>
 <h2 id="h-8-companions-and-parties">8. Companions and parties</h2>
 <ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Travelling in parties</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Companions who craft and carry for the group</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Missions and party duties</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Companions with their own goals and loyalties</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Companions who take on lasting duties for wages, scout and report back, and can leave</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Companions whose loyalty follows how they're treated and paid</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Hiring companions and mercenaries, and residents who recruit their own</li>
 </ul>
 <h2 id="h-9-knowledge-culture-and-society">9. Knowledge, culture and society</h2>
 <p>People know only what they have seen, heard or been told.</p>
@@ -181,61 +204,97 @@
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Perception-based knowledge: nobody is omniscient</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Letters and maps that carry real information</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Relationships and opinions formed through real interaction</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Living languages that drift and evolve over time <em>(in progress)</em></li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Reputation built from what people actually witness <em>(in progress)</em></li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Authored cultures with their own customs and languages</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Dialogue, fame and quests that emerge from the world</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Religion: practices, holy sites, clergy and schisms</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Living languages that drift and evolve through contact</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Reputation built from what people actually witness or are told</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Authored cultures with their own languages, names and calendars</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Dialogue, fame and quests that emerge from the world<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Talking with anyone, who answers from what they know and feel</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>First quests: supply deliveries and surveys, with real pay</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Introductions, earned names and fame</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>More kinds of quests</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Religion<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Worship and temple service at holy places, led by priests and elders</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Pilgrimages to holy places</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Taking part in religious and cultural institutions, and schisms under pressure</li>
+</ul>
+</li>
 </ul>
 <h2 id="h-10-law-politics-and-institutions">10. Law, politics and institutions</h2>
 <ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Law, procedure and enforcement: watchmen, courts and punishment</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Membership, offices and titles</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Land grants, delegation and taxation</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Membership, offices and titles<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Founding, joining and leaving institutions, with dues and treasuries</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Offices that are appointed, delegated, vacated and resigned</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Ranks within factions</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Land grants, delegation and taxation<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Taxes assessed and collected to pay guards and upkeep <em>(in progress)</em></li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Land grants, border claims and recognition</li>
+</ul>
+</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Estates, governing procedures and succession</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Diplomacy, intrigue and political crises</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>National control over territory</li>
 </ul>
 <h2 id="h-11-conflict-and-war">11. Conflict and war</h2>
 <ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Contact-based combat with protection, equipment and handling <em>(in progress)</em></li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Moving unseen, and fleeing <em>(in progress)</em></li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Tactical actions, formations and combat decisions</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Contact-based combat with protection, equipment and handling<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Armour, shields, ranged attacks, grappling, and rout</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>People who choose for themselves whether to fight, flee or surrender</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Parries, shoves, trips and poisoned weapons</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Moving unseen, and fleeing</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Pursuit</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Tactical actions, formations and combat decisions<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Position, facing, reach and moving in formation</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Standing orders, and mounted and shipboard fighting</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Outlaws<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Outlaw bands that form from real hardship, live from a hideout, and break up or go home</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Raids on stores, and robbing travellers on the road</li>
+</ul>
+</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Armed forces<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Raising, supplying and disbanding a force from a settlement's people</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Patrols, garrisons and escorts, with rations and pay</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fights between bands, patrols and armies</li>
+</ul>
+</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Mobilisation, supply lines and campaigns</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Captivity, ransom and sieges</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Taking captives, and releasing them</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Sieges</li>
 </ul>
 <h2 id="h-12-death-inheritance-and-continuation">12. Death, inheritance and continuation</h2>
 <p>Death is permanent, but your story doesn't have to end.</p>
 <ul>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Death by real causes, recorded in the world's history</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Inheritance of property and titles</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Continuing play through heirs and descendants</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Legacies that shape the world after a character is gone</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Inheritance of property, claims and debts through family</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Succession to offices and command, including regency and contested claims</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Continuing play as an adult relative</li>
 </ul>
 <h2 id="h-13-playing-online">13. Playing online</h2>
 <p>Writ is built to run as a durable multiplayer world.</p>
 <ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>A server that runs the world continuously, with a player API<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Each player sees only what their character can perceive</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Contextual actions that explain exactly why something can't be done</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Full end-to-end play and recovery through the player API <em>(in progress)</em></li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>You see only what your character can perceive</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Every action tells you exactly why it can't be done right now</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Joining by invitation</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Routines that keep your character fed and rested while you're away</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Your world is saved with its full history, and a server restart never loses your progress</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Every activity picks up exactly where it left off after a restart</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>A playable browser client<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>A map of the ground you know, with &quot;go here&quot; travel, distance and arrival time</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Character sheet, journal, today's plan, and profiles of people and places</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Conversation, trade, farming and herd keeping</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>A death screen that lets you begin a new life</li>
 </ul>
 </li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Invite-only registration with revocable credentials</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>A local, read-only observer view for watching a world run</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>The Writ Online game client <em>(design in progress)</em></li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fallback routines that keep your character fed and rested while you're away</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>A regional demo world, and long-running world observation spanning months of game time</li>
-</ul>
-<h2 id="h-14-deployment-and-operations">14. Deployment and operations</h2>
-<ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>A self-contained server container image</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Health and readiness reporting, with a clean shutdown that never loses state</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Saves with full history, backup and restore</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled checked/>Bounded load handling that refuses work explicitly rather than stalling</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Saving every mechanism's in-flight state, so any world resumes exactly where it stopped</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>An automated playthrough and disaster-recovery harness</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Performance and scaling targets for a fully living world</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>A map-centred client, with every screen a panel over the map and actions offered from what your character knows <em>(in progress)</em></li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>The world updating live on your screen</li>
 </ul>
 <hr />
 <p>This post is updated continuously as the Roadmap Expands and items are completed.</p>
